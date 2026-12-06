@@ -7,8 +7,7 @@ export default function DarkPageShell({ children }) {
         <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-violet-600/20 blur-[110px]" />
         <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-cyan-500/10 blur-[120px]" />
       </div>
-      <div className="relative z-10 container-padded py-8">
-        <DarkSiteNav />
+      <DarkSiteNav />
         {children}
       </div>
     </div>
